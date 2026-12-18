@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>krillion</title>
+<title>Gift Krillion</title>
 <!--
   GIFT DIVE - a Krillion-style game. One file, no build step, no server.
   Host it free on GitHub Pages: put this file in a repo as index.html, then
@@ -67,7 +67,7 @@
 </head>
 <body>
 <div class="app">
-  <div class="k-title">A KRILLION GIFTS!</div>
+  <div class="k-title">A KRILLION GIFTS</div>
   <div class="k-sub">ONE IN A KRILLION · DIVE DEEP</div>
 
   <div class="scene">
@@ -105,20 +105,46 @@ const HINT_AFTER = 3;       // misses before the hint appears
 
 const QUESTIONS = [
   {
-    prompt: "Name something people wake up early for",
+    prompt: "Name something that's smaller than a golf ball, dresses in green, and melts in the sun.",
+    secret: ["pistachio lindt", "pistachio lindor", "lindt pistachio", "lindor pistachio", "pistachio lindt chocolate", "pistachio lindt truffle", "lindt", "lindor"],
+    display: "Pistachio Lindt",
+    gift: "🍫",
+    hint: "It's a chocolate, with a nutty green centre.",
+    common: {"grape":100,"pea":150,"peas":150,"lime":200,"frog":250,"ice cube":300,"ice":300,"snowman":400,"popsicle":400,"butter":500,"ice cream":600,"candle":700,"gummy":800,"gummy bear":800,"mint":900,"gumdrop":900,"jelly bean":1000,"crayon":1100,"marshmallow":1200,"green m&m":2200,"m&m":1800,"m&ms":1800,"candy":1500,"chocolate":3200,"green chocolate":4000,"mint chocolate":3000,"truffle":4200,"chocolate truffle":4800,"pistachio":4500,"pistachio chocolate":5500,"chocolate ball":3800}
+  },
+  {
+    prompt: "Name something people wake up early for.",
     secret: ["big white", "bigwhite", "big white ski resort"],
-    display: "BIG WHITE",
-    gift: "🎟️ A BIG WHITE VOUCHER",
-    hint: "Think snow... and a mountain in B.C.",
-    common: {
-      "work":40,"school":40,"a job":40,"class":60,"alarm":50,"flight":90,"a flight":90,"the gym":120,"gym":120,
-      "workout":120,"coffee":70,"breakfast":80,"sunrise":160,"the sunrise":160,"fishing":380,"hunting":420,"bus":100,
-      "traffic":140,"kids":110,"church":300,"yoga":350,"running":260,"a run":260,"black friday":600,"sales":480,
-      "concert tickets":650,"skiing":1900,"ski":1900,"powder":2600,"powder day":3200,"snowboarding":1900,
-      "hiking":520,"golf":700,"tee time":900
-    }
+    display: "A day together at Big White",
+    gift: "🎟️",
+    hint: "Think snow...",
+    common: {"work":40,"school":40,"a job":40,"class":60,"alarm":50,"flight":90,"a flight":90,"the gym":120,"gym":120,"workout":120,"coffee":70,"breakfast":80,"sunrise":160,"the sunrise":160,"fishing":380,"hunting":420,"bus":100,"traffic":140,"kids":110,"church":300,"yoga":350,"running":260,"a run":260,"black friday":600,"sales":480,"concert tickets":650,"skiing":1900,"ski":1900,"powder":2600,"powder day":3200,"snowboarding":1900,"hiking":520,"golf":700,"tee time":900}
+  },
+  {
+    prompt: "What has a frame but holds no picture?",
+    secret: ["sunglasses", "sun glasses", "glasses", "eyeglasses", "shades", "sunnies", "ray ban", "rayban", "ray bans", "raybans", "ray ban sunglasses", "specs", "spectacles"],
+    display: "Ray-Ban Sunglasses",
+    gift: "🕶️",
+    hint: "You wear it on your face, and the sun is its best friend.",
+    common: {"bed":100,"bike":120,"car":120,"house":100,"door frame":100,"door":150,"tent":150,"empty frame":150,"phone":200,"window":200,"tv":300,"canvas":600,"mirror":600,"easel":700,"picture frame":50,"monocle":2500,"goggles":3500,"ski goggles":3600,"swim goggles":3400,"glasses case":3000,"binoculars":3300}
+  },
+  {
+    prompt: "What has slots, gets you money, but isn't a machine?",
+    secret: ["cardholder", "card holder", "wallet", "card wallet", "card case", "card sleeve", "cardholder wallet"],
+    display: "A Vivienne Westwood Cardholder",
+    gift: "💳",
+    hint: "Slim, pocket-sized, and a little bit designer.",
+    common: {"slot machine":80,"vending machine":60,"atm":100,"toaster":100,"bank":150,"cash register":300,"bag":300,"mailbox":400,"safe":500,"envelope":500,"piggy bank":600,"tip jar":700,"pocket":800,"briefcase":900,"purse":1500,"bank card":2000,"debit card":1800,"credit card":1800,"coin purse":2400,"money clip":3000,"billfold":3500}
+  },
+  {
+    prompt: "What tells a story without speaking?",
+    secret: ["scrapbook", "scrap book", "photo album", "album", "photobook", "photo book", "memory book", "memory album"],
+    display: "A Scrapbook of Us",
+    gift: "📖",
+    hint: "Pages, photos, and handwritten memories.",
+    common: {"song":150,"music":200,"picture":200,"photo":300,"photos":300,"photograph":300,"painting":400,"dance":500,"statue":600,"comic":600,"movie":100,"book":80,"silent film":700,"emoji":800,"sign language":900,"comic book":900,"eyes":1200,"mural":1300,"letters":1400,"mime":1500,"tattoo":1500,"puppet":1500,"body language":1800,"polaroid":1800,"tapestry":2000,"journal":2000,"storybook":2000,"diary":2200,"picture book":2200,"sketchbook":2500,"memories":2500,"yearbook":3000}
   }
-  // ---- add more questions here (copy the block above, add a comma) ----
+  // ---- add more questions here (copy a block above, add a comma) ----
 ];
 
 /* ───────────── ANSWER MATCHING ───────────── */
